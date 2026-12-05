@@ -74,9 +74,8 @@
     <dependencies>
         <dependency>
             <groupId>org.springdoc</groupId>
-            <!-- springdoc and Spring Boot MVC are tightly coupled: 2.8.x is required for Spring Boot -->
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-            <version>3.1.1</version>
+            <version>3.2.1</version>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -199,7 +198,7 @@
                  packaging, so Maven cannot build its model and silently drops all of handlebars'
                  transitive dependencies (e.g. commons-text, required at runtime by Handlebars'
                  EscapingStrategy). 4.5.2+ ship a valid parent POM, so transitive deps resolve normally. -->
-            <version>4.5.4</version>
+            <version>4.5.8</version>
         </dependency>
         <dependency>
             <groupId>commons-io</groupId>
